@@ -64,3 +64,5 @@ The six required topics, plus the JSONL log at 10 Hz with immediate TRANSITION l
 - Thresholds were tuned on the one provided bag.
 - `odom_enu` drifts slowly over the flight. The GPS offset tracking deliberately does not flag this.
 - If IMU 2 itself failed in heading, the two-IMU check would blame IMU 1.
+
+> **Ubuntu 22.04 Note:** ROS1 Noetic targets Ubuntu 20.04. On Ubuntu 22.04, build and run using the included `Dockerfile`.
