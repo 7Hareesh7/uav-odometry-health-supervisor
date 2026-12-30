@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>uav_supervisor</name><version>1.0.0</version>
+  <description>UAV odometry and health supervisor</description>
+  <maintainer email="7hareesh7@gmail.com">P Hareesh Kumar</maintainer><license>MIT</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>rospy</depend>
+  <depend>std_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>sensor_pkg</depend>
+</package>

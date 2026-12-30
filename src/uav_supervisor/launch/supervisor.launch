@@ -1,0 +1,9 @@
+<launch>
+  <arg name="log_path" default="/tmp/supervisor_log.jsonl"/>
+  <arg name="use_sim_time" default="true"/>
+  <param name="/use_sim_time" value="$(arg use_sim_time)"/>
+  <node pkg="uav_supervisor" type="supervisor_node.py" name="supervisor" output="screen" required="true">
+    <rosparam command="load" file="$(find uav_supervisor)/config/supervisor.yaml"/>
+    <param name="log_path" value="$(arg log_path)"/>
+  </node>
+</launch>

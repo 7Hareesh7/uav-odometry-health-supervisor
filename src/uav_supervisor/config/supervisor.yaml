@@ -1,0 +1,23 @@
+# Thresholds. Units: s, m, deg, rad/s, m/s^2
+timeout: {imu_1: 0.5, imu_2: 0.5, baro: 1.5, lidar: 1.0, odom_local: 1.0, odom_enu: 0.5, gps: 6.0}
+clear_s: 2.0            # a sensor must stay clean this long to return to HEALTHY
+recover_s: 3.0          # tracking must stay clean this long to step up one state
+init_s: 3.0             # core streams healthy this long to leave INITIALIZING
+acc_max: 50.0
+gyro_max: 15.0
+garbage_frac: 0.2       # fraction of bad IMU samples in 0.5 s
+yaw_degraded: 12.0      # IMU1-IMU2 yaw deviation from learned offset
+yaw_faulty: 20.0
+yaw_tau: 20.0
+bias_max: 0.05
+jolt_acc: 15.0
+shift_step: 2.0         # change in IMU1-IMU2 tilt across a jolt
+shift_min: 2.5          # distance from nominal tilt to declare a shift
+baro_jump: 15.0
+odom_jump: 3.0          # |position step - speed*dt|
+odom_hold: 8.0
+odom_max_speed: 20.0
+odom_max_latency: 0.5
+z_disagree: 10.0        # change in odom z vs baro over 5 s
+gps_innov: 15.0
+gps_tau: 10.0
